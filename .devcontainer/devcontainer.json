@@ -1,0 +1,12 @@
+{
+  "name": "zloss-qknorm-starter",
+  "image": "mcr.microsoft.com/devcontainers/python:3.11",
+  "postCreateCommand": "pip install --index-url https://download.pytorch.org/whl/cpu torch && pip install -r requirements-train.txt",
+  "customizations": {
+    "codespaces": {
+      "openFiles": [
+        "README.md"
+      ]
+    }
+  }
+}

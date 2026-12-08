@@ -1,0 +1,16 @@
+{
+ "knob": "zloss",
+ "value": "zloss",
+ "label": "zloss",
+ "baseline": "False",
+ "baseline_label": "the default setting",
+ "rows": [
+  "runs/index_rows.jsonl",
+  "runs/new.jsonl"
+ ],
+ "fix": {},
+ "family_free": [],
+ "controls": [],
+ "min_values": 4,
+ "values": []
+}

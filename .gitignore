@@ -1,0 +1,24 @@
+data/fineweb_*/
+data/raw/
+*.bin
+*.pt
+__pycache__/
+paper-conf/*.aux
+paper-conf/*.log
+paper-conf/*.out
+paper-conf/*.bbl
+paper-conf/*.blg
+.DS_Store
+
+paper-conf/*.fls
+paper-conf/*.fdb_latexmk
+paper-conf/main-icml.pdf
+*.log
+runs/repro.jsonl
+
+# LaTeX build files
+*.aux
+*.fls
+*.fdb_latexmk
+*.out
+*.synctex.gz

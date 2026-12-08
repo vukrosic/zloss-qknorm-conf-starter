@@ -1,0 +1,618 @@
+{
+ "fixes": [
+  {
+   "name": "z-loss 1e-4",
+   "cite": "Chowdhery et al. 2022",
+   "arxiv": "2204.02311",
+   "where": "200 steps, widths 32-512, QK-norm on and off",
+   "settings": 10,
+   "best_loss_change_range": [
+    -0.0005158628165995438,
+    0.002803918548879736
+   ],
+   "best_loss_change_mean": 0.0003677688954278224,
+   "edge_lr_ratio_range": [
+    0.9197306170206478,
+    1.0877179922017384
+   ],
+   "rows": [
+    {
+     "best_loss_change": -0.00021310848356836942,
+     "best_lr_ratio": 0.960652085421485,
+     "edge_lr_ratio": 0.9197306170206478,
+     "n_lrs": 13,
+     "d": 32,
+     "qk_norm": 0,
+     "steps": 200
+    },
+    {
+     "best_loss_change": 0.0010811514155433244,
+     "best_lr_ratio": 1.0105741753795363,
+     "edge_lr_ratio": 0.979262474789801,
+     "n_lrs": 12,
+     "d": 32,
+     "qk_norm": 1,
+     "steps": 200
+    },
+    {
+     "best_loss_change": 0.00040969392001333205,
+     "best_lr_ratio": 0.9978567674004798,
+     "edge_lr_ratio": 0.9814688240219466,
+     "n_lrs": 13,
+     "d": 64,
+     "qk_norm": 0,
+     "steps": 200
+    },
+    {
+     "best_loss_change": -0.00018596993908825965,
+     "best_lr_ratio": 0.9991764159272369,
+     "edge_lr_ratio": 1.0877179922017384,
+     "n_lrs": 14,
+     "d": 64,
+     "qk_norm": 1,
+     "steps": 200
+    },
+    {
+     "best_loss_change": 0.00013833129481088946,
+     "best_lr_ratio": 1.0175743614084016,
+     "edge_lr_ratio": 1.0026743073280786,
+     "n_lrs": 12,
+     "d": 128,
+     "qk_norm": 0,
+     "steps": 200
+    },
+    {
+     "best_loss_change": 0.0008417104947842091,
+     "best_lr_ratio": 0.9980035351806797,
+     "edge_lr_ratio": 0.9511167442438827,
+     "n_lrs": 14,
+     "d": 128,
+     "qk_norm": 1,
+     "steps": 200
+    },
+    {
+     "best_loss_change": -0.0002586527769281588,
+     "best_lr_ratio": 0.9629449790237672,
+     "edge_lr_ratio": 0.9941670814966329,
+     "n_lrs": 7,
+     "d": 256,
+     "qk_norm": 0,
+     "steps": 200
+    },
+    {
+     "best_loss_change": -0.00042352270356893484,
+     "best_lr_ratio": 1.012787322280646,
+     "edge_lr_ratio": 0.9696798013468458,
+     "n_lrs": 7,
+     "d": 256,
+     "qk_norm": 1,
+     "steps": 200
+    },
+    {
+     "best_loss_change": 0.002803918548879736,
+     "best_lr_ratio": 0.9429090115305572,
+     "edge_lr_ratio": 0.9935055118168812,
+     "n_lrs": 5,
+     "d": 512,
+     "qk_norm": 0,
+     "steps": 200
+    },
+    {
+     "best_loss_change": -0.0005158628165995438,
+     "best_lr_ratio": 0.9715280461742574,
+     "edge_lr_ratio": 1.0,
+     "n_lrs": 5,
+     "d": 512,
+     "qk_norm": 1,
+     "steps": 200
+    }
+   ]
+  },
+  {
+   "name": "QK-norm",
+   "cite": "Henry et al. 2020; Dehghani et al. 2023",
+   "arxiv": "2010.04245; 2302.05442",
+   "where": "200 steps, widths 32-512",
+   "settings": 8,
+   "best_loss_change_range": [
+    -0.05198938684632637,
+    0.002718980473536803
+   ],
+   "best_loss_change_mean": -0.0255472084486853,
+   "edge_lr_ratio_range": [
+    0.8246635373184716,
+    2.1927874398525
+   ],
+   "rows": [
+    {
+     "best_loss_change": 0.002718980473536803,
+     "best_lr_ratio": 1.1976181320391768,
+     "edge_lr_ratio": 0.971281029906126,
+     "n_lrs": 11,
+     "d": 32,
+     "qk_norm": 1,
+     "steps": 200
+    },
+    {
+     "best_loss_change": -0.004735437906496109,
+     "best_lr_ratio": 1.091101980571874,
+     "edge_lr_ratio": 0.8246635373184716,
+     "n_lrs": 13,
+     "d": 48,
+     "qk_norm": 1,
+     "steps": 200
+    },
+    {
+     "best_loss_change": -0.013864601583968295,
+     "best_lr_ratio": 0.9867433594308952,
+     "edge_lr_ratio": 0.9334122599683206,
+     "n_lrs": 12,
+     "d": 64,
+     "qk_norm": 1,
+     "steps": 200
+    },
+    {
+     "best_loss_change": -0.026936466742655263,
+     "best_lr_ratio": 0.8320216573171564,
+     "edge_lr_ratio": 1.0276175632221067,
+     "n_lrs": 13,
+     "d": 96,
+     "qk_norm": 1,
+     "steps": 200
+    },
+    {
+     "best_loss_change": -0.0243479437340266,
+     "best_lr_ratio": 0.9404151072280702,
+     "edge_lr_ratio": 1.4468263169468938,
+     "n_lrs": 11,
+     "d": 128,
+     "qk_norm": 1,
+     "steps": 200
+    },
+    {
+     "best_loss_change": -0.041250732077800834,
+     "best_lr_ratio": 0.6380870778156342,
+     "edge_lr_ratio": 1.2360950741193137,
+     "n_lrs": 10,
+     "d": 192,
+     "qk_norm": 1,
+     "steps": 200
+    },
+    {
+     "best_loss_change": -0.05198938684632637,
+     "best_lr_ratio": 0.8772286449518051,
+     "edge_lr_ratio": 2.1417167693450043,
+     "n_lrs": 9,
+     "d": 256,
+     "qk_norm": 1,
+     "steps": 200
+    },
+    {
+     "best_loss_change": -0.043972079171745726,
+     "best_lr_ratio": 0.8559888911148199,
+     "edge_lr_ratio": 2.1927874398525,
+     "n_lrs": 8,
+     "d": 512,
+     "qk_norm": 1,
+     "steps": 200
+    }
+   ]
+  },
+  {
+   "name": "warmup 20% instead of 5%",
+   "cite": "Wortsman et al. 2023",
+   "arxiv": "2309.14322",
+   "where": "100 steps, 64-token windows, widths 16-128, QK-norm on and off",
+   "settings": 8,
+   "best_loss_change_range": [
+    -0.029861479908957378,
+    0.030437125668362874
+   ],
+   "best_loss_change_mean": -0.0031141135504534345,
+   "edge_lr_ratio_range": [
+    0.89767582857814,
+    1.9014149455530358
+   ],
+   "rows": [
+    {
+     "best_loss_change": -0.029861479908957378,
+     "best_lr_ratio": 1.0320759539338016,
+     "edge_lr_ratio": 1.1038351263488886,
+     "n_lrs": 15,
+     "d": 16,
+     "qk_norm": 0,
+     "steps": 100
+    },
+    {
+     "best_loss_change": -0.015891546112800192,
+     "best_lr_ratio": 0.9643617612577421,
+     "edge_lr_ratio": 1.9014149455530358,
+     "n_lrs": 14,
+     "d": 16,
+     "qk_norm": 1,
+     "steps": 100
+    },
+    {
+     "best_loss_change": -0.028391126704853775,
+     "best_lr_ratio": 0.9072544971422017,
+     "edge_lr_ratio": 0.89767582857814,
+     "n_lrs": 13,
+     "d": 32,
+     "qk_norm": 0,
+     "steps": 100
+    },
+    {
+     "best_loss_change": -0.01859245703806245,
+     "best_lr_ratio": 0.6183523538130641,
+     "edge_lr_ratio": 1.1260184012727963,
+     "n_lrs": 13,
+     "d": 32,
+     "qk_norm": 1,
+     "steps": 100
+    },
+    {
+     "best_loss_change": 0.030437125668362874,
+     "best_lr_ratio": 1.3206316242200153,
+     "edge_lr_ratio": 1.1815943814731429,
+     "n_lrs": 11,
+     "d": 64,
+     "qk_norm": 0,
+     "steps": 100
+    },
+    {
+     "best_loss_change": 0.01970599027070641,
+     "best_lr_ratio": 1.337234696581316,
+     "edge_lr_ratio": 1.1677046969997489,
+     "n_lrs": 13,
+     "d": 64,
+     "qk_norm": 1,
+     "steps": 100
+    },
+    {
+     "best_loss_change": 0.027950746197767273,
+     "best_lr_ratio": 2.4067291419379147,
+     "edge_lr_ratio": 1.4377503195592038,
+     "n_lrs": 9,
+     "d": 128,
+     "qk_norm": 0,
+     "steps": 100
+    },
+    {
+     "best_loss_change": -0.010270160775790238,
+     "best_lr_ratio": 1.2054722680190237,
+     "edge_lr_ratio": 1.0192232217261654,
+     "n_lrs": 13,
+     "d": 128,
+     "qk_norm": 1,
+     "steps": 100
+    }
+   ]
+  },
+  {
+   "name": "output-head lr fixed at 0.01",
+   "cite": "Everett et al. 2024",
+   "arxiv": "2407.05872",
+   "where": "200 steps, widths 64-128, QK-norm on and off",
+   "settings": 4,
+   "best_loss_change_range": [
+    -0.04242381100025394,
+    -0.008161169058268136
+   ],
+   "best_loss_change_mean": -0.0222869768188938,
+   "edge_lr_ratio_range": [
+    0.78059731982802,
+    0.8541614266189009
+   ],
+   "rows": [
+    {
+     "best_loss_change": -0.008161169058268136,
+     "best_lr_ratio": 0.4526517976779811,
+     "edge_lr_ratio": 0.8541614266189009,
+     "n_lrs": 12,
+     "d": 64,
+     "qk_norm": 0,
+     "steps": 200
+    },
+    {
+     "best_loss_change": -0.012326486685984683,
+     "best_lr_ratio": 0.5184513631508855,
+     "edge_lr_ratio": 0.78059731982802,
+     "n_lrs": 11,
+     "d": 64,
+     "qk_norm": 1,
+     "steps": 200
+    },
+    {
+     "best_loss_change": -0.04242381100025394,
+     "best_lr_ratio": 0.25005274545614564,
+     "edge_lr_ratio": 0.8519107611043597,
+     "n_lrs": 9,
+     "d": 128,
+     "qk_norm": 0,
+     "steps": 200
+    },
+    {
+     "best_loss_change": -0.02623644053106844,
+     "best_lr_ratio": 0.39160016652227475,
+     "edge_lr_ratio": 0.8512346229178204,
+     "n_lrs": 10,
+     "d": 128,
+     "qk_norm": 1,
+     "steps": 200
+    }
+   ]
+  },
+  {
+   "name": "embedding and head lr fixed at 0.01",
+   "cite": "Yang et al. 2022",
+   "arxiv": "2203.03466",
+   "where": "200 steps, widths 32-256, QK-norm on and off",
+   "settings": 8,
+   "best_loss_change_range": [
+    -0.10969049919387253,
+    0.024220652153663202
+   ],
+   "best_loss_change_mean": -0.04971046181674743,
+   "edge_lr_ratio_range": [
+    0.19348686242434987,
+    0.42758638472687693
+   ],
+   "rows": [
+    {
+     "best_loss_change": 0.024220652153663202,
+     "best_lr_ratio": 0.3924969773227214,
+     "edge_lr_ratio": 0.2590263555361471,
+     "n_lrs": 10,
+     "d": 32,
+     "qk_norm": 0,
+     "steps": 200
+    },
+    {
+     "best_loss_change": 0.017357059125108876,
+     "best_lr_ratio": 0.3012797211565768,
+     "edge_lr_ratio": 0.23544579470411736,
+     "n_lrs": 10,
+     "d": 32,
+     "qk_norm": 1,
+     "steps": 200
+    },
+    {
+     "best_loss_change": -0.04211572184404666,
+     "best_lr_ratio": 0.3068476346000462,
+     "edge_lr_ratio": 0.19937481216880654,
+     "n_lrs": 12,
+     "d": 64,
+     "qk_norm": 0,
+     "steps": 200
+    },
+    {
+     "best_loss_change": -0.04137153842936048,
+     "best_lr_ratio": 0.3450499084086662,
+     "edge_lr_ratio": 0.19348686242434987,
+     "n_lrs": 13,
+     "d": 64,
+     "qk_norm": 1,
+     "steps": 200
+    },
+    {
+     "best_loss_change": -0.1012983602567612,
+     "best_lr_ratio": 0.10993387969003782,
+     "edge_lr_ratio": 0.2604068392184873,
+     "n_lrs": 10,
+     "d": 128,
+     "qk_norm": 0,
+     "steps": 200
+    },
+    {
+     "best_loss_change": -0.08155195908194734,
+     "best_lr_ratio": 0.21113521043067432,
+     "edge_lr_ratio": 0.24452123416033683,
+     "n_lrs": 12,
+     "d": 128,
+     "qk_norm": 1,
+     "steps": 200
+    },
+    {
+     "best_loss_change": -0.10969049919387253,
+     "best_lr_ratio": 0.12375990924453126,
+     "edge_lr_ratio": 0.42758638472687693,
+     "n_lrs": 10,
+     "d": 256,
+     "qk_norm": 0,
+     "steps": 200
+    },
+    {
+     "best_loss_change": -0.06323332700676332,
+     "best_lr_ratio": 0.20334918153100512,
+     "edge_lr_ratio": 0.386357089480818,
+     "n_lrs": 10,
+     "d": 256,
+     "qk_norm": 1,
+     "steps": 200
+    }
+   ]
+  }
+ ],
+ "logz_vs_steps": [
+  {
+   "d": 32,
+   "qk_norm": 0,
+   "steps": 200,
+   "best_loss": 4.703559999525309,
+   "logz_mean": 7.7285,
+   "logz_absmax": 12.848
+  },
+  {
+   "d": 32,
+   "qk_norm": 0,
+   "steps": 800,
+   "best_loss": 4.4463581097436045,
+   "logz_mean": 7.7492,
+   "logz_absmax": 14.1219
+  },
+  {
+   "d": 32,
+   "qk_norm": 0,
+   "steps": 2000,
+   "best_loss": 4.288460224266546,
+   "logz_mean": 7.8797,
+   "logz_absmax": 17.4649
+  },
+  {
+   "d": 32,
+   "qk_norm": 1,
+   "steps": 200,
+   "best_loss": 4.706278979998846,
+   "logz_mean": 7.7036,
+   "logz_absmax": 12.7798
+  },
+  {
+   "d": 32,
+   "qk_norm": 1,
+   "steps": 800,
+   "best_loss": 4.368484667160691,
+   "logz_mean": 7.9221,
+   "logz_absmax": 14.3952
+  },
+  {
+   "d": 32,
+   "qk_norm": 1,
+   "steps": 2000,
+   "best_loss": 4.15454,
+   "logz_mean": 7.7386,
+   "logz_absmax": 17.2018
+  },
+  {
+   "d": 64,
+   "qk_norm": 0,
+   "steps": 200,
+   "best_loss": 4.636081155067332,
+   "logz_mean": 7.7506,
+   "logz_absmax": 11.6712
+  },
+  {
+   "d": 64,
+   "qk_norm": 0,
+   "steps": 400,
+   "best_loss": 4.4761,
+   "logz_mean": 7.8146,
+   "logz_absmax": 12.4768
+  },
+  {
+   "d": 64,
+   "qk_norm": 0,
+   "steps": 800,
+   "best_loss": 4.243420287595617,
+   "logz_mean": 7.9201,
+   "logz_absmax": 13.1814
+  },
+  {
+   "d": 64,
+   "qk_norm": 0,
+   "steps": 2000,
+   "best_loss": 3.93809,
+   "logz_mean": 7.9152,
+   "logz_absmax": 15.2648
+  },
+  {
+   "d": 64,
+   "qk_norm": 1,
+   "steps": 200,
+   "best_loss": 4.622216553483364,
+   "logz_mean": 7.751,
+   "logz_absmax": 11.501
+  },
+  {
+   "d": 64,
+   "qk_norm": 1,
+   "steps": 400,
+   "best_loss": 4.3768,
+   "logz_mean": 7.9221,
+   "logz_absmax": 12.6471
+  },
+  {
+   "d": 64,
+   "qk_norm": 1,
+   "steps": 800,
+   "best_loss": 4.085762780568017,
+   "logz_mean": 8.1671,
+   "logz_absmax": 14.6504
+  },
+  {
+   "d": 64,
+   "qk_norm": 1,
+   "steps": 2000,
+   "best_loss": 3.83738,
+   "logz_mean": 8.0541,
+   "logz_absmax": 16.0093
+  },
+  {
+   "d": 128,
+   "qk_norm": 0,
+   "steps": 200,
+   "best_loss": 4.634265916569383,
+   "logz_mean": 7.7556,
+   "logz_absmax": 10.9465
+  },
+  {
+   "d": 128,
+   "qk_norm": 0,
+   "steps": 400,
+   "best_loss": 4.44483331701939,
+   "logz_mean": 7.751,
+   "logz_absmax": 11.9244
+  },
+  {
+   "d": 128,
+   "qk_norm": 0,
+   "steps": 800,
+   "best_loss": 4.260455397496875,
+   "logz_mean": 7.7093,
+   "logz_absmax": 12.9029
+  },
+  {
+   "d": 128,
+   "qk_norm": 0,
+   "steps": 2000,
+   "best_loss": 3.78453,
+   "logz_mean": 7.9529,
+   "logz_absmax": 15.6122
+  },
+  {
+   "d": 128,
+   "qk_norm": 1,
+   "steps": 200,
+   "best_loss": 4.6099179728353565,
+   "logz_mean": 7.7655,
+   "logz_absmax": 11.3175
+  },
+  {
+   "d": 128,
+   "qk_norm": 1,
+   "steps": 400,
+   "best_loss": 4.36097,
+   "logz_mean": 7.8563,
+   "logz_absmax": 12.527
+  },
+  {
+   "d": 128,
+   "qk_norm": 1,
+   "steps": 800,
+   "best_loss": 3.988137016192323,
+   "logz_mean": 8.0684,
+   "logz_absmax": 13.8806
+  },
+  {
+   "d": 128,
+   "qk_norm": 1,
+   "steps": 2000,
+   "best_loss": 3.66659,
+   "logz_mean": 8.0661,
+   "logz_absmax": 15.0625
+  }
+ ],
+ "logz_mean_range": [
+  7.7036,
+  8.1671
+ ]
+}
